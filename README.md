@@ -15,4 +15,4 @@ An end-to-end marketing analytics solution that consolidates raw campaign logs f
 ## 📈 Key Business Insights
 * **Top Performing Channel:** Email generated the highest ROI and lowest Cost Per Acquisition (CPA).
 * **Budget Tracking:** Identified channels exceeding planned monthly budgets using dynamic Budget Variance tracking.
-*
+
